@@ -1,0 +1,28 @@
+header{
+  width: 100%;
+  min-width: 1300px;
+  height: 80px;
+  background-color: #fff;
+  box-shadow: 0 1px 5px rgba(0,0,0,0.1);
+}
+header > .wrap{
+  height: 80px;
+  padding: 0 110px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo img{display: block;}/*로고이미지 여백 약 4px 제거하기위해*/
+
+.navi{
+  display: flex;
+  gap:32px;
+}
+.navi a{
+  font-size: 15px;
+  color: #191919;
+}
+.navi li.on a{
+  color: #10c9c3;
+  font-weight: bold;
+}

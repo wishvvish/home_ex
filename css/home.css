@@ -1,0 +1,41 @@
+.banner{
+  width: 100%;
+  min-width: 1300px;
+  height: 320px;
+  background-color: #f6f6f6;
+}
+.banner > .wrap{
+  padding-top: 80px;
+  text-align: center;
+}
+.banner h1{
+  font-size: 36px;
+  line-height: 80px;
+}
+.banner p{
+  font-size: 16px;
+  line-height: 26px;
+}
+/*contents*/
+.contents{
+  width: 100%;
+}
+.contents > .wrap{
+  display: flex;
+  flex-wrap: wrap;/*줄바꿈허용*/
+}
+.contents .box{
+  width: 325px; height: 280px;
+  position: relative;/*포지션:앱솔루트를 적용한 자식요소의 기준이 된다*/
+  cursor: pointer;
+}
+.box .eye{
+  position: absolute;
+  inset: 0;
+  background: rgba(16,201,195,0.6) url(../img/eye.png) no-repeat center;
+  opacity: 0;
+  transition: .5s;
+}
+.box:hover .eye{
+  opacity: 1;
+}

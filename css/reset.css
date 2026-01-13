@@ -1,0 +1,22 @@
+*{
+  margin: 0; padding: 0;
+  box-sizing: border-box;
+}
+ul,li{list-style: none;}
+a{text-decoration: none;}
+input, textarea, select, button{
+  border: none; outline: none;
+}
+body{
+  font-family: Arial, Helvetica, sans-serif;
+  color: #191919;
+}
+.wrap{
+  width: 1300px;
+  margin: auto;
+}
+/*플레이스 홀더 초기화*/
+::placeholder{
+  font-family: Arial, Helvetica, sans-serif;
+  color:#999;
+}
